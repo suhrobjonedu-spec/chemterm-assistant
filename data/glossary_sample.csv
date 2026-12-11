@@ -1,0 +1,30 @@
+id,en,synonyms,formula,cas,ru,uz,category
+ammonia,ammonia,,NH3,7664-41-7,аммиак,ammiak,nitrogen compounds
+ammonia_water,ammonia water,aqueous ammonia|ammonium hydroxide,NH4OH,1336-21-6,аммиачная вода,ammiakli suv,nitrogen compounds
+nitric_acid,nitric acid,,HNO3,7697-37-2,азотная кислота,azot kislotasi,acids
+ammonium_nitrate,ammonium nitrate,AN|ammonium saltpeter,NH4NO3,6484-52-2,аммиачная селитра,ammiakli selitra,fertilizers
+urea,urea,carbamide,CO(NH2)2,57-13-6,карбамид,karbamid,fertilizers
+uan,urea ammonium nitrate solution,UAN|UAN solution,,,карбамидо-аммиачная смесь,karbamid-ammiakli aralashma,fertilizers
+ammonium_sulfate,ammonium sulfate,ammonium sulphate,(NH4)2SO4,7783-20-2,сульфат аммония,ammoniy sulfat,fertilizers
+potassium_chloride,potassium chloride,potash|muriate of potash,KCl,7447-40-7,хлорид калия,kaliy xlorid,fertilizers
+phosphoric_acid,phosphoric acid,orthophosphoric acid,H3PO4,7664-38-2,фосфорная кислота,fosfat kislota,acids
+sulfuric_acid,sulfuric acid,sulphuric acid,H2SO4,7664-93-9,серная кислота,sulfat kislota,acids
+oleum,oleum,fuming sulfuric acid,,8014-95-7,олеум,oleum,acids
+sodium_hydroxide,sodium hydroxide,caustic soda|lye,NaOH,1310-73-2,гидроксид натрия,natriy gidroksid,alkalis
+sodium_carbonate,sodium carbonate,soda ash,Na2CO3,497-19-8,карбонат натрия,natriy karbonat,alkalis
+calcium_carbonate,calcium carbonate,limestone,CaCO3,471-34-1,карбонат кальция,kalsiy karbonat,minerals
+hydrogen,hydrogen,hydrogen gas,H2,1333-74-0,водород,vodorod,gases
+nitrogen,nitrogen,nitrogen gas,N2,7727-37-9,азот,azot,gases
+oxygen,oxygen,oxygen gas,O2,7782-44-7,кислород,kislorod,gases
+methane,methane,natural gas,CH4,74-82-8,метан,metan,gases
+carbon_dioxide,carbon dioxide,,CO2,124-38-9,диоксид углерода,uglerod dioksidi,gases
+carbon_monoxide,carbon monoxide,,CO,630-08-0,оксид углерода,uglerod oksidi,gases
+nitric_oxide,nitric oxide,nitrogen monoxide,NO,10102-43-9,оксид азота(II),azot(II) oksidi,nitrogen compounds
+nitrogen_dioxide,nitrogen dioxide,,NO2,10102-44-0,диоксид азота,azot dioksidi,nitrogen compounds
+nitrous_oxide,nitrous oxide,dinitrogen oxide,N2O,10024-97-2,оксид азота(I),azot(I) oksidi,nitrogen compounds
+hydrogen_sulfide,hydrogen sulfide,hydrogen sulphide,H2S,7783-06-4,сероводород,vodorod sulfid,gases
+methanol,methanol,methyl alcohol,CH3OH,67-56-1,метанол,metanol,organics
+caprolactam,caprolactam,,C6H11NO,105-60-2,капролактам,kaprolaktam,organics
+cyclohexanone,cyclohexanone,,C6H10O,108-94-1,циклогексанон,siklogeksanon,organics
+hydroxylamine_sulfate,hydroxylamine sulfate,hydroxylammonium sulfate,(NH3OH)2SO4,10039-54-0,сульфат гидроксиламина,gidroksilamin sulfat,organics
+demin_water,demineralized water,demin water|DM water,,,обессоленная вода,tuzsizlantirilgan suv,utilities
